@@ -1,0 +1,57 @@
+{
+  "manifest_version": 3,
+  "name": "ODN Asistente",
+  "version": "3.13.0",
+  "description": "Revisa actividades de Oracle Field Service (RF - ODN) contra ODN Visualizer (iMaster NCE) y hace la Limpieza ODN con la hoja de Google.",
+  "permissions": [
+    "tabs",
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "http://*/*",
+    "https://*/*",
+    "https://script.google.com/*",
+    "https://script.googleusercontent.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Mostrar / Ocultar ODN Asistente"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "js": [
+        "content/00-diagnostico.js",
+        "content/01-base.js",
+        "content/02-nombres-y-comparacion.js",
+        "content/03-nomenclatura.js",
+        "content/04-dom.js",
+        "content/05-odn-arbol.js",
+        "content/06-odn-paginacion.js",
+        "content/07-odn-puertos.js",
+        "content/08-oracle-rfodn.js",
+        "content/09-odn-validacion.js",
+        "content/10-avisos.js",
+        "content/11-mensajes.js",
+        "content/12-panel.js",
+        "content/13-oracle-acciones.js",
+        "content/14-odn-acciones.js",
+        "content/15-flujo.js",
+        "content/16-limpieza.js"
+      ],
+      "all_frames": true,
+      "run_at": "document_idle",
+      "match_about_blank": true
+    }
+  ],
+  "icons": {
+    "48": "icons/odn.png",
+    "128": "icons/odn-128.png"
+  }
+}

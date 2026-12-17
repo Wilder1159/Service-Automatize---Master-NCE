@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ODN Asistente</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="brand">
+          <span class="mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" width="22" height="22">
+              <path d="M6 16h7M19 16h7" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+              <circle cx="16" cy="16" r="3.2" fill="#5eead4" />
+              <circle cx="6" cy="16" r="2" fill="currentColor" />
+              <circle cx="26" cy="16" r="2" fill="currentColor" />
+            </svg>
+          </span>
+          <div>
+            <p class="eyebrow">Campo</p>
+            <h1>ODN Asistente</h1>
+          </div>
+        </div>
+        <p class="lede">Cruza los cintillos de la orden con el nombre de cada puerto del FAT.</p>
+      </header>
+      <button id="validate" type="button">Validar en ODN</button>
+      <p id="status" role="status">Abre la orden en Oracle y ODN Visualizer en otra pestaña.</p>
+      <section id="result" hidden></section>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
